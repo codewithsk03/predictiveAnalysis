@@ -1,0 +1,72 @@
+Unit 1
+12/08/2026
+
+**Data collection: Collecting relevant Data that helps to reach your goal
+
+
+**two data set 
+1. Primary Dataset(Difficult to collect)
+2. Secondary Dataset(simply download from website)
+
+
+**Model Training:    By the time data has been prepared for analysis
+**Model Evaluation:  Because each machine learning model results in a biased
+**Model Improvement: If better performance is needed it becomes necessary
+
+
+**Ml Lifecycle
+1.business goal identification
+2.ml problem framing
+3.data processing
+4.model development
+5.model deployment
+6.model monitoring
+7.model retraining
+
+
+**Python Data Structure
+1.list
+2.Tuple 
+3.set 
+4.Dictionary
+5.Numpy Array
+6.Pandas Series
+7.Pandas Dataframe
+
+
+**Saving,loadinng and removing
+file.write(" ")  
+df = pd.read_csv(" ")
+df = pd.read_xlsx(" ")
+df = sns.load_dataset(" ")
+
+
+**24/08/2026**
+
+
+import numpy as np 
+def get_parameters(df):
+    parameters={}
+    
+
+
+
+**26-08-2026**
+
+**Linear Regression 
+positve linear regression - moves in positive direction 
+negative linear regression - x increase y decrease 
+
+** Error = Estimated Value - Actual Value
+
+independent variable : x 
+dependent variable   : y
+
+
+*** speed ***
+y = mx+c
+y: distance travelled in a fixed duration of time 
+
+R-squared value is a statistical measure of 
+how close the data are to the fitted regression line 
+also known as coefficient of determination 

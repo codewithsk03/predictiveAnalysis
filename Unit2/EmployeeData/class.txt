@@ -1,0 +1,8 @@
+Encoding
+1 Label encoding 
+   --> Ordinal data (data whos have order like size in s,xl,l)
+2 One hot encoding 
+   --> use generally for a nominal data (data whos not have any order) 
+3 Feature encoding
+   -->  
+4 Target Encoding
